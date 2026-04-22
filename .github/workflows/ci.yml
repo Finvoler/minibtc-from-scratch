@@ -19,5 +19,5 @@ jobs:
       - run: |
           python -m pip install --upgrade pip
           pip install -e ".[dev]"
-      - run: pytest -q
-      - run: python -m minibtc demo
+      - run: pytest -q tests/
+      - run: python -m minibtc sign "hello ci"

@@ -1,4 +1,6 @@
 """Tiny CLI: ``python -m minibtc demo | mine | sign``."""
+from __future__ import annotations
+
 import argparse
 import sys
 
